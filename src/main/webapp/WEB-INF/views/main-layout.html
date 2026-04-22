@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <meta charset="UTF-8">
+    <title layout:title-pattern="$LAYOUT_TITLE - $CONTENT_TITLE">Nhà Hàng Của Tài</title>
+    <style>
+        header { background: #333; color: white; padding: 1rem; text-align: center; }
+        footer { background: #eee; padding: 1rem; text-align: center; margin-top: 20px; }
+        .container { width: 80%; margin: auto; min-height: 400px; }
+    </style>
+    <th:block layout:fragment="css"></th:block>
+</head>
+<body>
+
+<header>
+    <h1>LOGO NHÀ HÀNG</h1>
+    <nav>
+        <a th:href="@{/dishes}">Danh sách</a> |
+        <a href="#">Liên hệ</a>
+    </nav>
+</header>
+
+<div class="container">
+    <main layout:fragment="content">
+        <p>Nội dung mặc định</p>
+    </main>
+</div>
+
+<footer>
+    <p>© 2026 - Thông tin liên hệ: tai@restaurant.com</p>
+    <th:block layout:fragment="footer-scripts"></th:block>
+</footer>
+
+</body>
+</html>
